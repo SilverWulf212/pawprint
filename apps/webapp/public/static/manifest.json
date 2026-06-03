@@ -1,0 +1,19 @@
+{
+  "name": "Pawprint",
+  "lang": "en-US",
+  "short_name": "Pawprint",
+  "description": "Asset and equipment tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#FFFFFF",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/static/images/pawprint-logo-x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
